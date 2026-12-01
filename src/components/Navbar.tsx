@@ -5,9 +5,10 @@ import { CLINIC, buildWhatsAppUrl } from '../data/clinicData';
 import { BrandLogo } from './BrandLogo';
 
 const NAV_LINKS = [
+  { href: '#familia', label: 'Família & Cuidado' },
   { href: '#servicos', label: 'Serviços e Exames' },
   { href: '#agendar', label: 'Agendar' },
-  { href: '#localizacao', label: 'Localização e Dúvidas' },
+  { href: '#localizacao', label: 'Localização' },
 ] as const;
 
 export function Navbar() {

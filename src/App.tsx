@@ -4,6 +4,7 @@ import { IntroCurtain } from './components/IntroCurtain';
 import { Navbar } from './components/Navbar';
 import { Hero } from './components/Hero';
 import { MarqueeBand } from './components/MarqueeBand';
+import { FamilyGallerySection } from './components/FamilyGallerySection';
 import { ServicesSection } from './components/ServicesSection';
 import { BookingSection } from './components/BookingSection';
 import { LocationAndFaq } from './components/LocationAndFaq';
@@ -20,6 +21,7 @@ export function App() {
         <main>
           <Hero />
           <MarqueeBand />
+          <FamilyGallerySection />
           <ServicesSection />
           <BookingSection />
           <LocationAndFaq />
