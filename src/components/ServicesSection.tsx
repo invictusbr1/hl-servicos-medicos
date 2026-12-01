@@ -88,7 +88,7 @@ export function ServicesSection() {
           <div
             role="tablist"
             aria-label="Filtrar serviços médicos"
-            className="inline-flex flex-wrap gap-1.5 rounded-full border border-sky-border bg-sky-soft/70 p-1.5"
+            className="inline-flex shrink-0 flex-wrap gap-1.5 rounded-2xl border border-sky-border bg-sky-soft/70 p-1.5 lg:flex-nowrap lg:rounded-full"
           >
             {TABS.map((tab) => {
               const isActive = activeTab === tab.id;
@@ -99,7 +99,7 @@ export function ServicesSection() {
                   role="tab"
                   aria-selected={isActive}
                   onClick={() => setActiveTab(tab.id)}
-                  className={`relative rounded-full px-4 py-2 text-xs font-semibold transition-colors sm:text-sm ${
+                  className={`relative whitespace-nowrap rounded-full px-4 py-2 text-xs font-semibold transition-colors sm:text-sm ${
                     isActive ? 'text-white' : 'text-navy/80 hover:text-navy'
                   }`}
                 >
